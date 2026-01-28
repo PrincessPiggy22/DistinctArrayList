@@ -22,7 +22,16 @@ public class Exercise19_03 {
     public static <E> ArrayList<E> removeDuplicates(ArrayList<E> list) {
         // TODO: Implement this method
         System.out.println("TODO: removeDuplicates() not implemented yet");
-        return null;
+        ArrayList<E> noDupes = new ArrayList<E>();
+        
+        for(int i = 0; i < list.size(); i++){
+            if(!noDupes.contains(list.get(i))){
+                noDupes.add(list.get(i));
+            }
+        }
+        
+        
+        return noDupes;
     }
 
     public static void main(String[] args) {
